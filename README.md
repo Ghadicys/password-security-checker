@@ -35,6 +35,9 @@ Output:
 `Missing: special character`
 `Weak password`
 
+## Demo
+
+![Password checker output](photo_2026-08-24_00-11-28.jpg)
 ### Strong Password
 
 Input:
