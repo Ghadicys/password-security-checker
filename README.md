@@ -23,3 +23,22 @@ Run the program using Python and enter a password when prompted.
 ## Purpose
 
 This project was created as a beginner cybersecurity project to practice Python programming and basic password security concepts.
+## Example
+
+### Weak Password
+
+Input:
+`hello123`
+
+Output:
+`Missing: uppercase letter`
+`Missing: special character`
+`Weak password`
+
+### Strong Password
+
+Input:
+`Hello123!`
+
+Output:
+`Strong password`
